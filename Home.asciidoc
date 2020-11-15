@@ -1,0 +1,9 @@
+
+
+Cada grupo deberá realizar:
+
+1. Configurar el repositorio remoto asociado a la aplicación entregada en Github.com para trabajar con una estrategia de ramas → Gitflow
+2. Se deberán crear los siguientes grupos: Dev, QA, RM y Ops.
+3. Cada grupo tendrá configurado los permisos asociados a la estrategia gitflow.
+4. El equipo Dev deberá crear dos feature asociados a la aplicación y generar los PR respectivos para su paso a producción.
+5. Se sacar una foto de los commits mezclados a la master y subirlo a Moodle
